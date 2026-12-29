@@ -12,7 +12,7 @@ Acesse a versão publicada: https://telmo-br.github.io/chamados/
 - Indicadores e gráficos por categoria e prioridade para acompanhar a demanda.
 - Resumo do atendimento para compartilhamento por WhatsApp/SMS.
 - Exportação dos registros em CSV.
-- Estrutura de PWA, com `manifest.json` e `sw.js`, para uso como aplicativo web.
+- Estrutura de PWA, com `manifest.json` e `pwabuilder-sw.js`, para uso como aplicativo web.
 - Armazenamento local no navegador, sem necessidade de servidor para o uso básico.
 
 > Atenção: como os dados ficam armazenados localmente no navegador, faça exportações periódicas em CSV e evite registrar informações sensíveis desnecessárias.
